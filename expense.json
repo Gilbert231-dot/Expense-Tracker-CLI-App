@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "description": "Groceries",
+    "amount": 75,
+    "CreatedAt": "06 March 2026, 00:13",
+    "UpdatedAt": "06 March 2026, 00:13"
+  },
+  {
+    "id": 2,
+    "description": "Transport",
+    "amount": 50,
+    "CreatedAt": "06 March 2026, 00:14",
+    "UpdatedAt": "06 March 2026, 00:14"
+  },
+  {
+    "id": 3,
+    "description": "Utilities",
+    "amount": 99,
+    "CreatedAt": "06 March 2026, 00:14",
+    "UpdatedAt": "06 March 2026, 00:14"
+  },
+  {
+    "id": 4,
+    "description": "Lunch",
+    "amount": 20,
+    "CreatedAt": "06 March 2026, 00:15",
+    "UpdatedAt": "06 March 2026, 00:15"
+  },
+  {
+    "id": 5,
+    "description": "Snacks",
+    "amount": 30,
+    "CreatedAt": "06 March 2026, 00:15",
+    "UpdatedAt": "06 March 2026, 00:15"
+  },
+  {
+    "id": 6,
+    "description": "Dining",
+    "amount": 50,
+    "CreatedAt": "06 March 2026, 00:15",
+    "UpdatedAt": "06 March 2026, 00:15"
+  },
+  {
+    "id": 7,
+    "description": "Subscription",
+    "amount": 99,
+    "CreatedAt": "06 March 2026, 00:16",
+    "UpdatedAt": "06 March 2026, 00:16"
+  },
+  {
+    "id": 8,
+    "description": "Shopping",
+    "amount": 200,
+    "CreatedAt": "06 March 2026, 00:16",
+    "UpdatedAt": "06 March 2026, 00:16"
+  },
+  {
+    "id": 9,
+    "description": "Fruits",
+    "amount": 75,
+    "CreatedAt": "06 March 2026, 00:33",
+    "UpdatedAt": "06 March 2026, 00:33"
+  },
+  {
+    "id": 10,
+    "description": "Coffee",
+    "amount": 50,
+    "CreatedAt": "06 March 2026, 00:33",
+    "UpdatedAt": "06 March 2026, 00:33"
+  }
+]
